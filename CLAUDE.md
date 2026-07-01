@@ -168,6 +168,7 @@ CLI commands and groups include:
 - `server`
 - `session`
 - `tracoor`
+- `upload`
 - `upgrade`
 - `version`
 
